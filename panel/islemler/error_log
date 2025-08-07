@@ -1,0 +1,10 @@
+[16-Nov-2023 09:01:12 Europe/Berlin] PHP Notice:  Undefined index: mail_onayi in /home/biners/public_html/panel/islemler/islem.php on line 126
+[16-Nov-2023 09:01:12 Europe/Berlin] PHP Notice:  Undefined index: duyuru_onayi in /home/biners/public_html/panel/islemler/islem.php on line 127
+[19-Nov-2023 21:03:28 Europe/Berlin] PHP Notice:  Undefined index: dogum_tarihi in /home/biners/public_html/panel/islemler/kayitislem.php on line 9
+[19-Nov-2023 21:41:32 Europe/Berlin] PHP Notice:  Undefined index: dogum_tarihi in /home/biners/public_html/panel/islemler/kayitislem.php on line 9
+[19-Nov-2023 21:42:20 Europe/Berlin] PHP Notice:  Undefined index: dogum_tarihi in /home/biners/public_html/panel/islemler/kayitislem.php on line 9
+[20-Nov-2023 06:50:40 Europe/Berlin] PHP Notice:  Undefined index: dogum_tarihi in /home/biners/public_html/panel/islemler/kayitislem.php on line 9
+[20-Nov-2023 07:03:48 Europe/Berlin] PHP Notice:  Undefined index: dogum_tarihi in /home/biners/public_html/panel/islemler/kayitislem.php on line 9
+[20-Nov-2023 07:04:12 Europe/Berlin] PHP Notice:  Undefined index: dogum_tarihi in /home/biners/public_html/panel/islemler/kayitislem.php on line 9
+[20-Nov-2023 07:12:02 Europe/Berlin] PHP Notice:  Undefined index: dogum_tarihi in /home/biners/public_html/panel/islemler/kayitislem.php on line 9
+[20-Nov-2023 09:58:42 Europe/Berlin] PHP Notice:  Undefined index: dogum_tarihi in /home/biners/public_html/panel/islemler/kayitislem.php on line 9
